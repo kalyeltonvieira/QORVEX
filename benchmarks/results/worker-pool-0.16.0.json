@@ -1,0 +1,201 @@
+{
+  "configuration": {
+    "concurrency": 16,
+    "operations": 32,
+    "pool_sizes": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "created_at": "2026-12-17T22:38:29.392872+00:00",
+  "results": {
+    "1": {
+      "aggregate_throughput_ops_s": 134.3,
+      "latency": {
+        "count": 32,
+        "median_ms": 9.314,
+        "p95_ms": 224.456,
+        "throughput_ops_s": 11.13
+      },
+      "wall_time_ms": 238.27,
+      "worker_pids": [
+        14688
+      ],
+      "worker_stats": [
+        {
+          "active": 0,
+          "completed": 64,
+          "errors": 0,
+          "index": 0,
+          "pid": 14688
+        }
+      ],
+      "workers_configured": 1,
+      "workers_started": 1
+    },
+    "2": {
+      "aggregate_throughput_ops_s": 181.07,
+      "latency": {
+        "count": 32,
+        "median_ms": 13.102,
+        "p95_ms": 172.26,
+        "throughput_ops_s": 14.72
+      },
+      "wall_time_ms": 176.727,
+      "worker_pids": [
+        4908,
+        24024
+      ],
+      "worker_stats": [
+        {
+          "active": 0,
+          "completed": 32,
+          "errors": 0,
+          "index": 0,
+          "pid": 4908
+        },
+        {
+          "active": 0,
+          "completed": 32,
+          "errors": 0,
+          "index": 1,
+          "pid": 24024
+        }
+      ],
+      "workers_configured": 2,
+      "workers_started": 2
+    },
+    "4": {
+      "aggregate_throughput_ops_s": 130.56,
+      "latency": {
+        "count": 32,
+        "median_ms": 34.016,
+        "p95_ms": 236.694,
+        "throughput_ops_s": 10.11
+      },
+      "wall_time_ms": 245.104,
+      "worker_pids": [
+        18924,
+        24092,
+        23168,
+        20368
+      ],
+      "worker_stats": [
+        {
+          "active": 0,
+          "completed": 17,
+          "errors": 0,
+          "index": 0,
+          "pid": 18924
+        },
+        {
+          "active": 0,
+          "completed": 16,
+          "errors": 0,
+          "index": 1,
+          "pid": 24092
+        },
+        {
+          "active": 0,
+          "completed": 16,
+          "errors": 0,
+          "index": 2,
+          "pid": 23168
+        },
+        {
+          "active": 0,
+          "completed": 15,
+          "errors": 0,
+          "index": 3,
+          "pid": 20368
+        }
+      ],
+      "workers_configured": 4,
+      "workers_started": 4
+    },
+    "8": {
+      "aggregate_throughput_ops_s": 36.28,
+      "latency": {
+        "count": 32,
+        "median_ms": 223.409,
+        "p95_ms": 877.044,
+        "throughput_ops_s": 2.6
+      },
+      "wall_time_ms": 882.07,
+      "worker_pids": [
+        24064,
+        22572,
+        25156,
+        22592,
+        21536,
+        25148,
+        25116,
+        1060
+      ],
+      "worker_stats": [
+        {
+          "active": 0,
+          "completed": 8,
+          "errors": 0,
+          "index": 0,
+          "pid": 24064
+        },
+        {
+          "active": 0,
+          "completed": 8,
+          "errors": 0,
+          "index": 1,
+          "pid": 22572
+        },
+        {
+          "active": 0,
+          "completed": 8,
+          "errors": 0,
+          "index": 2,
+          "pid": 25156
+        },
+        {
+          "active": 0,
+          "completed": 8,
+          "errors": 0,
+          "index": 3,
+          "pid": 22592
+        },
+        {
+          "active": 0,
+          "completed": 8,
+          "errors": 0,
+          "index": 4,
+          "pid": 21536
+        },
+        {
+          "active": 0,
+          "completed": 8,
+          "errors": 0,
+          "index": 5,
+          "pid": 25148
+        },
+        {
+          "active": 0,
+          "completed": 8,
+          "errors": 0,
+          "index": 6,
+          "pid": 25116
+        },
+        {
+          "active": 0,
+          "completed": 8,
+          "errors": 0,
+          "index": 7,
+          "pid": 1060
+        }
+      ],
+      "workers_configured": 8,
+      "workers_started": 8
+    }
+  },
+  "schema": "QORVEX-SPQR-WORKER-POOL-BENCHMARK-1",
+  "version": "0.16.0"
+}

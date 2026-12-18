@@ -1,0 +1,456 @@
+{
+  "campaign": "coverage-guided SPQR adapter and envelope parser fuzzing",
+  "coverage_scope": "Python line coverage for qorvex/signal_spqr.py and qorvex/signal_spqr_session.py. Native Rust parsing was exercised through the real worker, but Rust compiler branch/edge coverage is not collected.",
+  "covered_lines": [
+    {
+      "file": "signal_spqr.py",
+      "line": 31
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 35
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 37
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 38
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 39
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 40
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 44
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 46
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 145
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 146
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 147
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 243
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 244
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 249
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 251
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 277
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 278
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 279
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 280
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 283
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 284
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 285
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 292
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 293
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 300
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 306
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 312
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 313
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 314
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 315
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 318
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 319
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 320
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 321
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 322
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 323
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 326
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 327
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 328
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 330
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 332
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 334
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 335
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 339
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 340
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 342
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 343
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 347
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 373
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 375
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 376
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 378
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 379
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 380
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 381
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 382
+    },
+    {
+      "file": "signal_spqr.py",
+      "line": 385
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 83
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 87
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 89
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 90
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 91
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 92
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 96
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 98
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 102
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 103
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 104
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 108
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 109
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 110
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 112
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 113
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 137
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 138
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 139
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 140
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 141
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 142
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 144
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 178
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 180
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 182
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 183
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 184
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 186
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 188
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 189
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 190
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 191
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 192
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 194
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 195
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 196
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 198
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 199
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 200
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 201
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 202
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 203
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 204
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 206
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 207
+    },
+    {
+      "file": "signal_spqr_session.py",
+      "line": 209
+    }
+  ],
+  "elapsed_seconds": 0.76,
+  "envelope_corpus_entries": 5,
+  "executions_per_second": 336.98,
+  "interesting_inputs": 4,
+  "iterations": 256,
+  "limitations": [
+    "Not LLVM/libFuzzer coverage of Rust internals.",
+    "All adapter modes use the same pinned upstream SPQR crate.",
+    "Fuzz results are not a cryptographic security audit."
+  ],
+  "native_corpus_entries": 1,
+  "native_reference": {
+    "commit": "3a69df8f01179fce970693f072b710a8ab8dc6c2",
+    "crate": "SPQR 1.7.0",
+    "validated_seed_message": true
+  },
+  "outcomes": {
+    "envelope-accepted": 1,
+    "envelope:invalid SPQR reference envelope JSON": 104,
+    "envelope:invalid envelope message identifier": 4,
+    "envelope:unknown or missing envelope fields": 13,
+    "envelope:unsupported SPQR reference envelope profile": 7,
+    "native-accepted": 88,
+    "native-rejected:reference SPQR receive failed: epoch not in valid range: 14466": 1,
+    "native-rejected:reference SPQR receive failed: epoch not in valid range: 170": 1,
+    "native-rejected:reference SPQR receive failed: epoch not in valid range: 5": 2,
+    "native-rejected:reference SPQR receive failed: epoch not in valid range: 99": 1,
+    "native-rejected:reference SPQR receive failed: message decode failed": 37
+  },
+  "phase": "1.12",
+  "seed": 4384,
+  "unexpected_exceptions": 0,
+  "unique_python_lines": 104,
+  "version": "0.21.0"
+}

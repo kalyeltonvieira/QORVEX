@@ -1,0 +1,22 @@
+{
+  "schema": "QORVEX-SPQR-DIFFERENTIAL-VECTORS-1",
+  "version": "0.20.0",
+  "upstream": {
+    "crate": "spqr",
+    "version": "1.7.0",
+    "commit": "3a69df8f01179fce970693f072b710a8ab8dc6c2"
+  },
+  "execution_modes": [
+    "one-shot",
+    "persistent",
+    "pool"
+  ],
+  "test_secret_hex": "4f525645582d444946462d544553542d53454352455400000000000000000000",
+  "expected_semantics": [
+    "sender and receiver derive equal 32-byte message keys",
+    "subsequent reverse-direction messages remain interoperable",
+    "malformed message acceptance is equivalent across execution modes",
+    "a rejected message does not consume the caller's serialized state"
+  ],
+  "note": "Test-only deterministic input; ciphertext and message bytes remain randomized."
+}

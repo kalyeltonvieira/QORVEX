@@ -1,0 +1,115 @@
+{
+  "campaign": "native Rust branch-probe-guided SPQR parser fuzzing",
+  "corpus_entries": 17,
+  "coverage_features": [
+    {
+      "branch": "decode.empty",
+      "id": 0
+    },
+    {
+      "branch": "decode.nonempty",
+      "id": 1
+    },
+    {
+      "branch": "decode.base64url_accepted",
+      "id": 3
+    },
+    {
+      "branch": "decode.base64url_rejected",
+      "id": 4
+    },
+    {
+      "branch": "decode.canonical_accepted",
+      "id": 7
+    },
+    {
+      "branch": "operation.initialize",
+      "id": 10
+    },
+    {
+      "branch": "operation.send",
+      "id": 11
+    },
+    {
+      "branch": "operation.receive",
+      "id": 12
+    },
+    {
+      "branch": "operation.unsupported",
+      "id": 13
+    },
+    {
+      "branch": "initialize.role_A2B",
+      "id": 14
+    },
+    {
+      "branch": "initialize.role_B2A",
+      "id": 15
+    },
+    {
+      "branch": "initialize.role_rejected",
+      "id": 16
+    },
+    {
+      "branch": "initialize.spqr_success",
+      "id": 20
+    },
+    {
+      "branch": "send.spqr_success",
+      "id": 22
+    },
+    {
+      "branch": "send.spqr_error",
+      "id": 23
+    },
+    {
+      "branch": "receive.spqr_success",
+      "id": 24
+    },
+    {
+      "branch": "receive.message_decode_error",
+      "id": 25
+    },
+    {
+      "branch": "receive.other_error",
+      "id": 27
+    },
+    {
+      "branch": "request.json_accepted",
+      "id": 30
+    },
+    {
+      "branch": "request.json_rejected",
+      "id": 31
+    },
+    {
+      "branch": "line_reader.newline",
+      "id": 41
+    }
+  ],
+  "coverage_scope": "Explicit Rust probes in JSON/base64 validation, operation dispatch, role validation, bounded line reader and SPQR receive success/error categories. Corpus retention is guided by previously unseen probe IDs.",
+  "elapsed_seconds": 4.788,
+  "executions_per_second": 53.47,
+  "iterations": 256,
+  "limitations": [
+    "This Windows MinGW toolchain cannot compile LLVM instrumentation because profiler_builtins is unavailable.",
+    "The upstream SPQR crate is called directly, but its internal control-flow branches are not independently instrumented; receive paths are distinguished by explicit outcome probes.",
+    "This is not a cryptographic security audit."
+  ],
+  "new_corpus_inputs": 1,
+  "outcomes": {
+    "accepted": 21,
+    "base64-rejected": 14,
+    "json-rejected": 152,
+    "rejected": 36,
+    "role-rejected": 1,
+    "spqr-decode-rejected": 48
+  },
+  "phase": "1.13",
+  "seed": 4400,
+  "seed_exchange_validated": true,
+  "seed_inputs": 16,
+  "unexpected_failures": 0,
+  "unique_native_branch_probes": 21,
+  "version": "0.22.0"
+}

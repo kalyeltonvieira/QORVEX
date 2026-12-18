@@ -1,0 +1,21 @@
+{
+  "coverage": {
+    "bidirectional_ratchet_rounds_per_pair": 6,
+    "cross_mode_pairs": 9,
+    "malformed_messages": 132,
+    "state_recovery_after_rejection": true
+  },
+  "created_at": "2026-12-17T22:55:54.612400+00:00",
+  "elapsed_seconds": 15.824,
+  "execution_modes": [
+    "one-shot process per operation",
+    "persistent native process",
+    "bounded persistent worker pool"
+  ],
+  "exit_code": 0,
+  "schema": "QORVEX-SPQR-DIFFERENTIAL-REPORT-1",
+  "scope_note": "All execution modes call the same pinned upstream Signal SPQR crate. This checks adapter/execution-path equivalence, not independent cryptographic implementations.",
+  "stderr": "",
+  "stdout": "...........                                                              [100%]\n11 passed in 14.80s\n",
+  "version": "0.20.0"
+}

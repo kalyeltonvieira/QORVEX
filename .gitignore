@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+native/**/target/
+.pytest_cache/
+*.py[cod]
+.ruff_cache/
+keys/
+.vault/
+qorvex-vault/
+*.pem
+*.key
+*.secret
+
+# TLA+ TLC generated state graph
+formal/model/states/
+formal/model/*.dot
+formal/model/*_TTrace_*.tla
+
+native/**/.tools/
+

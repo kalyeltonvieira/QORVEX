@@ -1,0 +1,605 @@
+{
+  "aggregate_reduction_percent": 64.55,
+  "case_count": 17,
+  "cases": [
+    {
+      "expected_native_response": {
+        "error": "state is not valid base64url: Invalid symbol 33, offset 0."
+      },
+      "id": "3e09418376dfd2ea",
+      "probe_ids": [
+        1,
+        4,
+        12,
+        30,
+        41
+      ],
+      "request": {
+        "message": "",
+        "operation": "receive",
+        "state": "!"
+      }
+    },
+    {
+      "expected_native_response": {
+        "profile": "SIGNAL-SPQR-REFERENCE-1",
+        "state": "CigKIBPPVsnAiZYdkqbU73Rw8o-o6U4gevHG-Y63-7IlsETOEAEYASIAGnIycApICAESRAogCIUjBmSzvTY1nqjMJVJEoplUPfrkWbzJdbqNv3bjXOMSIN_Pk6TJR8SGcazwhxSeBucvxUSzBmZBU_kIIVl01Y2VEiQIMBAQGgAaABoAGgAaABoAGgAaABoAGgAaABoAGgAaABoAGgA",
+        "upstream_commit": "3a69df8f01179fce970693f072b710a8ab8dc6c2",
+        "upstream_version": "1.7.0"
+      },
+      "id": "316643953c082dae",
+      "probe_ids": [
+        1,
+        3,
+        7,
+        10,
+        15,
+        20,
+        30,
+        41
+      ],
+      "request": {
+        "operation": "initialize",
+        "role": "B2A",
+        "shared_secret": "E89WycCJlh2SptTvdHDyj6jpTiB68cb5jrf7siWwRM4"
+      }
+    },
+    {
+      "expected_native_response": {
+        "key": "khMCCpvgyS3qDL9REzOEzuvsF4TrW4JJrzeS1qqRjjc",
+        "profile": "SIGNAL-SPQR-REFERENCE-1",
+        "state": "CigKIBPPVsnAiZYdkqbU73Rw8o-o6U4gevHG-Y63-7IlsETOEAEYASIAEtMbCAEaqhsKIhIg12KQPFamDwrVvUQpHUnbocZpwyW5HeGVHC67X7ewcw4SgxsIYBIg928xw-RGeEbocxXOzAxkYhRGujdrZCHLFwENZ9JKl_Aa3BoAAAABSm9gQfZQw54ZZUFxOUEQrH4TKbEiQbzgN1tqL2_BqHoAAAACTM1af07Q6naMF9IHIRMmv_BQAFPB9kPmbw4yQ9xdeigAAAADp9OLcStP1VwcLhjFBPMSBDUBT-q0XhF2rYktMLhOc1UAAAAEsPKbAfO1n04xYesR-31z2nMcFkGE9NOxjf50LCpMBq0AAAAFg8cN4Zti-scdo3l_nlKvy2PFJ0z6aqomCtiSJSWo3T0AAAAG8P-0dLJkJ_HM6gegw5xSZ0MrGEQoYDc23ia5RxQJJoUAAAAH3MKzg_wV8WGMZxwI71bvEusuxXwz6LGH8L0ybRFWdmMAAAAIZ7-geTKlq6ELOpqaBAr8t44T8Ue35CA9u8Dq5w7XjVEAAAAJTcxUpXBf1wyYfxcVPrD3cqhpP0fjql7Cz4KM55IjWZ0AAAAKfy28_KpZJ-5HYlsUh7v518gsBxQIXKhVOBh-kCAEd2wAAAALgWY52y7KIJC5VDVRVwIlLsqDzAowXC4WwhNl6zRwFg8AAAAM9grQXV6OO5A7Cyr8VItKPkUOYlLqYojWY1KBQ3COLCcAAAAN9e3m3kaKceolztAixhjWzXyo99vxyvS_1QPhKq6y8KAAAAAOXJw0MVB8yY1PuYX_73HZunej_1iyHNsoCnffkZ_Lz_YAAAAPGu1mneLWHYudX1qQjBCK9mdQxIo-fDJ7U9LEvDxqrkEAAAAQ9IANF0NcWoLLI2TxxkpZl3zKeOMgkwuDX6MVL-TOpLYAAAARe_o475fTWlXsxp_B3phQszLVZZqxQyTWuD_aV84ncTsAAAASF7BjBD6qBTcol-S5lEY8iwuxqz58L_Eq6XFBu0XFUDQAAAATjWQcKoBJ-sAxLpGjFc8Q9_BYNVU61CWfgERsu9zygJcAAAAUA4-ffnKGs79AG5V4kMHOzVCO7pak-w-7LU0DXFUbDpsAAAAVxmLH8hUTRUWTUKOYeEg76VG0rQ2cOsHSdksHVAH7wYMAAAAW6Upu9H-gUMpw2Jp9usB3TfAMYAGuk0POvZLyays1YmUAAAAXLuG6eO2L9yEGULoVRyDEBJ0hpAB5By9Xa-oezNo77oEAAAAYsmcXadS7u2XTlKcN5ff-3ZaVjg8y9k0lHH3gjXzHf5YAAAAZQjyMyLXgdgTka1kELKeR2q3t5A5c0Ygn4wn0WI5VTbIAAAAaJ4OUiXIqHupcUHd0dM6SllIF5iDJpHHshn-DeBBQvC4AAAAbZNRPrlU9VcqahKB6ziEm3MoQkVSup9TDQ6BaibIAGKsAAAAc4IXBQAUEnKEZoMfdozHYU_vC-GZE2tlhUiKC0FTM7lEAAAAd1sqrbgdBAnIIPhsxAZcO9grqNlsL6jR8jbHgtsYNn9YAAAAezxUdyBY5j8jOj-MEsGnMYsxZHEMkCx3kIwk2-kV1aQUAAAAf9Xu19MEn2a3m5ub45-LAPgiVWkXv-nmnERiyJP1deQsAAAAgbGjqbr3nVZHGb9w382Vffo8e5AT89i8sQrppUealeIUAAAAh2u6qLRS2kur5whu6K1nXtYXR0HE04TN7_AbHZbBiYQQAAAAiOrKQAJgsyCQv-_m7_ulGC6Jjye2SiVuAznzebgZ7KlsAAAAjYAlh5Z0rrwFbRSzsmt1slSR1rw6ITw2fc0O1Xe0ukiYAAAAkNZby4s1k5WhxKWvFsL1boyeO4kdd8PWrnJhTgQeuSEQAAAAlEZ15q_lPBAxmV5rfBDh4U_bWWDQ3vjmim2jHa2dsjJAAAAAmH-XE2XKcgUJZqaxAJSxNnhpipYojODZnV8pcNcO4bxcAAAAnrE939Hh2_Z0u8q8YwXmgiofs5YgfLH4k85GOHujNP_0AAAAoreaeXZ0xm-s8Nz6szuRiESpUYL5thx5QcFrl4BNF5voAAAAp4cSixk2ZlDZSc3b0Md6Upby7h6fH22OlOi95TYPubfYAAAAqoc7iWKHmCcBqrmBcOJ8yeIoAFdDKKdbUgspEa3ApMIcAAAArgzs4Cx8cud8zOgvial711owrEW54iKwxni1KX299A98AAAAsG4aO8VIWxNChLcOLDvQgnH8AEV_sUE9TYY4086bu1eAAAAAt9YoX71txy2u7pqcqA9FHtiL6lT5c4-QkNwYtp6ZsvQwAAAAuC-IFDYe_6vNuSBHPNSSyow5zH81YBI1A7FG-vHyhtq8AAAAvOJH15AcPa7D8-sJ25qcAcjPW1YuO4zuw0h97CUqbZx4AAAAwF0LU5ngN2DwZaRIB7fRE-W-G_fR-CUyxKZvqC1gnkwEAAAAxXuoKKPYgrec2daEMKKF822Dctu1TGwsluXwgcakBZ88AAAAyeBqgTE-zDIxHOyQ_UHjjDpojpvsu3nyfryBj77zWfe4AAAAzO4KcJbUtZYS-n7y-rv5dN4NfARWLNiXIm7yHvyGhHMoAAAA0iEwgAbHmohCLpFZ4asTvoFuy4GMxki7X_tTiFboX2V0AAAA16FIooB4Klc9ifJXdPs0wM10Iq4Mku6PLmiyd2WPxwyAAAAA2Ju2OQqYVbn6LO4288EPbTPObTW6TyFNSz0XBC9pVoL4AAAA3Wr-MHghLEGYxHD2IKWwx1kNqbHTecAcktwhbx-6s_W4AAAA4ZY_nz9gisqoXHhKj7sq0ngtlxbPDZmGEq1lKP4QAVxoAAAA5qSSAYhugaM7KBXBEWP5IeDQNNtj_rv1DO0LZfvoKmxUAAAA6O9QuWvilmynf-azO6bwdpac4IauTgWtI8tmvrYENRUcAAAA7BR_ny1gvF1QSGvtO4pDfD58pf7_HvHJ5w7gWZKT4okUAAAA8_ncMFQyN96ovx9U3yl3Nnxgv-1B82lqXXJ1bahwy9wsAAAA9Tco7WTk8qjZcTf60XjFZWbbUjtpb-_FYBnS-1ue1tmkAAAA-jHrlEXIy9vsuk60CONSPC0K92TkB11PB4ijeSNfe2toAAAA_qxl4LwJxupj33B8BiN76IgIJdvfTLelZ9cJJbPxlW3kAAABA8QaAfQcLcV_IE7iUMOfsXhboCVTc1q3tzyjIDLadRSAAAABB-bVq1eL4jZCBbg8EmaTl098ppdHeVdlu-zp_ad9UGIYAAABCHsnRwWgAu1TXlcL-qOmcrPrG24uWsCKWelUF6YeMhTYAAABDwswNF3uMOhxBbOkn3OC6y4xGRqWS3CDwntx6FocItXgAAABEeXaiKrQZGcw-Ir2fJLxqjBRDGTPudEs0zgh8QRe8-fQAAABF2Jbe84d2do1fJXlSZCrif5ADuYycF4INV2ZF0QwWmF4AAABGUIajdDY2NIeJknskiStNBWzRokrfkAdyVizFMMS-LlIAAABHIY8SFgZv6kHVIxhdPZIW_5eby1Wiq7bQ-WANZ2iK2MwAAABIMX4Cn5pe-9yfEyCxJcJf1w9GgPjDFYgkCLKTZEGRE-YAAABJZMj_2bs6zY_8orCK0QJI3oD4PBghxcOv7jfQ1RBgAW8AAABKe_Hv_WL_2x1Vy78EEab3JeoTv5R6h7mU02x1dRA3CJUAAABLkRNdTHh6fG9oVlPwCFuuj7_pTURqjH1fCh2YytNp0QkAAABMuKt7XbUa8-ZmheFZnSmjKaUvbv-5Wqql_a11eKk34MQAAABNqA8MpCjqepkldPh2HHd5c3sVFz0aKnA4UNC6ixrBm_gAAABO5k6RpIv7DaEEO0hxqi8nE1S7AF8u7ia1iYcAVUFZw3IAAABPQoTo7s__mCqmgH5TwEtaEscO-9EVeuScP1cwzhYTQZAAAABQnu5x1KcGUX0uGb4-xgau5xGyDqJouVd2RWVZP_sThEgAAABR18WlPdKMLUMjQM9KoCsRwb0xUzTg3jGpX4rSoEYc4CMAAABSqsCuIDDG0STAR-Xiw7gLfQPWEnHEhXJALGbQIqg_9TIAAABT5uZlLHPGyNQeo8dcNPBwwC7MaSyrN6niRsLYzFGdAvsAAABUgWkUh5_QNQtMSTvGyQ0OmNrXwiZTrVkPB3-0nnZXvDwAAABV6UciCqPOWvFN7MeUcKi8wisb8_ksVLOPZbiobP7dtyUAAABWvTJqqRf1kaEuBb--B-6_i54e2I3to6BeDroWrshuBBcAAABXJaY4mRCvLE2bOzBCjtpne9uMQCdB3z-RftyM5oL3q74AAABYEGonO8pt4SMvhXyNWDW0AwAr51RmQ29ZJ95aPMNi3dAAAABZQHSw9M06vq_c6zBhVy9s8TFJ_CVbK41VJ4hp1bHDkO4AAABaHzzeJ3PePtVJbe666NbvSyq0dOBXmefaOQ0xEEFfuLkAAABbLbsFz5CZ3w0Ok24B1P66vztmafy-howF1p7cSQHo9hkAAABcgc2Ov9Svf-Le7MjzWk0dB0wr1haxyqgUGT_OIkkj-0UAAABdxjuu4tRk4ItZ5o4uN77DW2XWIr85VWJ-zqwsavfRacIAAABehLdimT2EIZVFi5jYPn2vAcBCgvi6rtwOZiHtQmnpprMAAABf3GspsEfNuj4KbTauowkHH-D1wRaSj0gJo7d-DJNIF3wiID_KxSWxZcDbN57bymzl1KNrKwetSyDOVpUovb2EjBUcMgAacjJwCkgIARJECiAIhSMGZLO9NjWeqMwlUkSimVQ9-uRZvMl1uo2_duNc4xIg38-TpMlHxIZxrPCHFJ4G5y_FRLMGZkFT-QghWXTVjZUSJAgwEBAaABoAGgAaABoAGgAaABoAGgAaABoAGgAaABoAGgAaAA",
+        "upstream_commit": "3a69df8f01179fce970693f072b710a8ab8dc6c2",
+        "upstream_version": "1.7.0"
+      },
+      "id": "52e5ad7b1ee00e07",
+      "probe_ids": [
+        1,
+        3,
+        7,
+        12,
+        24,
+        30,
+        41
+      ],
+      "request": {
+        "message": "Jyxg",
+        "operation": "receive",
+        "state": "CigKIBPPVsnAiZYdkqbU73Rw8o-o6U4gevHG-Y63-7IlsETOEAEYASIAGnIycApICAESRAogCIUjBmSzvTY1nqjMJVJEoplUPfrkWbzJdbqNv3bjXOMSIN_Pk6TJR8SGcazwhxSeBucvxUSzBmZBU_kIIVl01Y2VEiQIMBAQGgAaABoAGgAaABoAGgAaABoAGgAaABoAGgAaABoAGgA"
+      }
+    },
+    {
+      "expected_native_response": {
+        "error": "reference SPQR send failed: state decode failed"
+      },
+      "id": "9dd950b08ff9c60d",
+      "probe_ids": [
+        1,
+        3,
+        7,
+        11,
+        23,
+        30,
+        41
+      ],
+      "request": {
+        "operation": "send",
+        "state": "lQ"
+      }
+    },
+    {
+      "expected_native_response": {
+        "error": "reference SPQR receive failed: message decode failed"
+      },
+      "id": "95e278aa1908d87d",
+      "probe_ids": [
+        1,
+        3,
+        7,
+        12,
+        25,
+        30,
+        41
+      ],
+      "request": {
+        "message": "AQ",
+        "operation": "receive",
+        "state": "gA"
+      }
+    },
+    {
+      "expected_native_response": {
+        "error": "role must be A2B or B2A"
+      },
+      "id": "8f666c68b5bb268e",
+      "probe_ids": [
+        1,
+        3,
+        7,
+        10,
+        16,
+        30,
+        41
+      ],
+      "request": {
+        "operation": "initialize",
+        "role": "",
+        "shared_secret": "E89WycCJlh2SptTvdHDyj6jpTiB68cb5jrf7siWwRM4"
+      }
+    },
+    {
+      "expected_native_response": {
+        "error": "reference SPQR send returned an empty state"
+      },
+      "id": "c370a0797a2dea50",
+      "probe_ids": [
+        1,
+        3,
+        7,
+        11,
+        22,
+        30,
+        41
+      ],
+      "request": {
+        "operation": "send",
+        "state": "WNlQ"
+      }
+    },
+    {
+      "expected_native_response": {
+        "error": "reference SPQR receive failed: state decode failed"
+      },
+      "id": "242238e5f0fd800f",
+      "probe_ids": [
+        1,
+        3,
+        7,
+        12,
+        27,
+        30,
+        41
+      ],
+      "request": {
+        "message": "ECAw",
+        "operation": "receive",
+        "state": "gA"
+      }
+    },
+    {
+      "expected_native_response": {
+        "error": "message must not be empty"
+      },
+      "id": "3822b81c6d7866fc",
+      "probe_ids": [
+        0,
+        1,
+        3,
+        7,
+        12,
+        30,
+        41
+      ],
+      "request": {
+        "message": "",
+        "operation": "receive",
+        "state": "gA"
+      }
+    },
+    {
+      "expected_native_response": {
+        "profile": "SIGNAL-SPQR-REFERENCE-1",
+        "state": "CiYKIBPPVsnAiZYdkqbU73Rw8o-o6U4gevHG-Y63-7IlsETOGAEiABpMCkoKSAgBEkQKIAiFIwZks702NZ6ozCVSRKKZVD365Fm8yXW6jb9241zjEiDfz5OkyUfEhnGs8IcUngbnL8VEswZmQVP5CCFZdNWNlQ",
+        "upstream_commit": "3a69df8f01179fce970693f072b710a8ab8dc6c2",
+        "upstream_version": "1.7.0"
+      },
+      "id": "d2770a9de42809e8",
+      "probe_ids": [
+        1,
+        3,
+        7,
+        10,
+        14,
+        20,
+        30,
+        41
+      ],
+      "request": {
+        "operation": "initialize",
+        "role": "A2B",
+        "shared_secret": "E89WycCJlh2SptTvdHDyj6jpTiB68cb5jrf7siWwRM4"
+      }
+    },
+    {
+      "expected_native_response": {
+        "error": "reference SPQR receive failed: message decode failed"
+      },
+      "id": "a3b3aaaf162a80f4",
+      "probe_ids": [
+        1,
+        3,
+        7,
+        12,
+        25,
+        30,
+        41
+      ],
+      "request": {
+        "message": "Af8",
+        "operation": "receive",
+        "state": "gA"
+      }
+    },
+    {
+      "expected_native_response": {
+        "error": "message is not valid base64url: Invalid symbol 42, offset 0."
+      },
+      "id": "49ffef1ae525bb0a",
+      "probe_ids": [
+        1,
+        3,
+        4,
+        7,
+        12,
+        30,
+        41
+      ],
+      "request": {
+        "message": "*",
+        "operation": "receive",
+        "state": "gA"
+      }
+    }
+  ],
+  "cross_mode_regression_count": 12,
+  "elapsed_seconds": 58.922,
+  "limitations": [
+    "Original fuzz corpus remains unchanged.",
+    "Only supported operations are replayed across the public engine interface.",
+    "Malformed JSON and unsupported operation cases remain native parser fixtures.",
+    "Probe preservation is not upstream SPQR internal branch coverage."
+  ],
+  "minimization": [
+    {
+      "file": "3e09418376dfd2ea871fe6002d69f375cd673a369390d2c509ee38534f19c3fa.json",
+      "minimized_bytes": 48,
+      "minimized_sha256": "3e09418376dfd2ea871fe6002d69f375cd673a369390d2c509ee38534f19c3fa",
+      "native_response": {
+        "error": "state is not valid base64url: Invalid symbol 33, offset 0."
+      },
+      "original_bytes": 98,
+      "probe_ids": [
+        1,
+        4,
+        12,
+        30,
+        41
+      ],
+      "reduction_percent": 51.02,
+      "source_sha256": "081d09534a3bd003da398c401294a3a326829ee3a6befb1b3dce7bb0280bf710"
+    },
+    {
+      "file": "316643953c082daee68323d5a650719a7d1441a9f4c650964df376d311a57010.json",
+      "minimized_bytes": 101,
+      "minimized_sha256": "316643953c082daee68323d5a650719a7d1441a9f4c650964df376d311a57010",
+      "native_response": {
+        "profile": "SIGNAL-SPQR-REFERENCE-1",
+        "state": "CigKIBPPVsnAiZYdkqbU73Rw8o-o6U4gevHG-Y63-7IlsETOEAEYASIAGnIycApICAESRAogCIUjBmSzvTY1nqjMJVJEoplUPfrkWbzJdbqNv3bjXOMSIN_Pk6TJR8SGcazwhxSeBucvxUSzBmZBU_kIIVl01Y2VEiQIMBAQGgAaABoAGgAaABoAGgAaABoAGgAaABoAGgAaABoAGgA",
+        "upstream_commit": "3a69df8f01179fce970693f072b710a8ab8dc6c2",
+        "upstream_version": "1.7.0"
+      },
+      "original_bytes": 101,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        10,
+        15,
+        20,
+        30,
+        41
+      ],
+      "reduction_percent": 0.0,
+      "source_sha256": "316643953c082daee68323d5a650719a7d1441a9f4c650964df376d311a57010"
+    },
+    {
+      "file": "bd4b7e686e4e1aecd9db81cc0146b4b84ac019d9450300b82ba4491cdcccb9a9.json",
+      "minimized_bytes": 47,
+      "minimized_sha256": "bd4b7e686e4e1aecd9db81cc0146b4b84ac019d9450300b82ba4491cdcccb9a9",
+      "native_response": {
+        "error": "shared_secret must be exactly 32 bytes"
+      },
+      "original_bytes": 65,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        10,
+        30,
+        41
+      ],
+      "reduction_percent": 27.69,
+      "source_sha256": "36b24d302573ace16b38f6511e2a34c46c71fe395fff6f519c5da64eee3d7d0a"
+    },
+    {
+      "file": "52e5ad7b1ee00e070a8ff53b8a67093d197ff4beee3adb09b36940711f86323c.json",
+      "minimized_bytes": 262,
+      "minimized_sha256": "52e5ad7b1ee00e070a8ff53b8a67093d197ff4beee3adb09b36940711f86323c",
+      "native_response": {
+        "key": "khMCCpvgyS3qDL9REzOEzuvsF4TrW4JJrzeS1qqRjjc",
+        "profile": "SIGNAL-SPQR-REFERENCE-1",
+        "state": "CigKIBPPVsnAiZYdkqbU73Rw8o-o6U4gevHG-Y63-7IlsETOEAEYASIAEtMbCAEaqhsKIhIg12KQPFamDwrVvUQpHUnbocZpwyW5HeGVHC67X7ewcw4SgxsIYBIg928xw-RGeEbocxXOzAxkYhRGujdrZCHLFwENZ9JKl_Aa3BoAAAABSm9gQfZQw54ZZUFxOUEQrH4TKbEiQbzgN1tqL2_BqHoAAAACTM1af07Q6naMF9IHIRMmv_BQAFPB9kPmbw4yQ9xdeigAAAADp9OLcStP1VwcLhjFBPMSBDUBT-q0XhF2rYktMLhOc1UAAAAEsPKbAfO1n04xYesR-31z2nMcFkGE9NOxjf50LCpMBq0AAAAFg8cN4Zti-scdo3l_nlKvy2PFJ0z6aqomCtiSJSWo3T0AAAAG8P-0dLJkJ_HM6gegw5xSZ0MrGEQoYDc23ia5RxQJJoUAAAAH3MKzg_wV8WGMZxwI71bvEusuxXwz6LGH8L0ybRFWdmMAAAAIZ7-geTKlq6ELOpqaBAr8t44T8Ue35CA9u8Dq5w7XjVEAAAAJTcxUpXBf1wyYfxcVPrD3cqhpP0fjql7Cz4KM55IjWZ0AAAAKfy28_KpZJ-5HYlsUh7v518gsBxQIXKhVOBh-kCAEd2wAAAALgWY52y7KIJC5VDVRVwIlLsqDzAowXC4WwhNl6zRwFg8AAAAM9grQXV6OO5A7Cyr8VItKPkUOYlLqYojWY1KBQ3COLCcAAAAN9e3m3kaKceolztAixhjWzXyo99vxyvS_1QPhKq6y8KAAAAAOXJw0MVB8yY1PuYX_73HZunej_1iyHNsoCnffkZ_Lz_YAAAAPGu1mneLWHYudX1qQjBCK9mdQxIo-fDJ7U9LEvDxqrkEAAAAQ9IANF0NcWoLLI2TxxkpZl3zKeOMgkwuDX6MVL-TOpLYAAAARe_o475fTWlXsxp_B3phQszLVZZqxQyTWuD_aV84ncTsAAAASF7BjBD6qBTcol-S5lEY8iwuxqz58L_Eq6XFBu0XFUDQAAAATjWQcKoBJ-sAxLpGjFc8Q9_BYNVU61CWfgERsu9zygJcAAAAUA4-ffnKGs79AG5V4kMHOzVCO7pak-w-7LU0DXFUbDpsAAAAVxmLH8hUTRUWTUKOYeEg76VG0rQ2cOsHSdksHVAH7wYMAAAAW6Upu9H-gUMpw2Jp9usB3TfAMYAGuk0POvZLyays1YmUAAAAXLuG6eO2L9yEGULoVRyDEBJ0hpAB5By9Xa-oezNo77oEAAAAYsmcXadS7u2XTlKcN5ff-3ZaVjg8y9k0lHH3gjXzHf5YAAAAZQjyMyLXgdgTka1kELKeR2q3t5A5c0Ygn4wn0WI5VTbIAAAAaJ4OUiXIqHupcUHd0dM6SllIF5iDJpHHshn-DeBBQvC4AAAAbZNRPrlU9VcqahKB6ziEm3MoQkVSup9TDQ6BaibIAGKsAAAAc4IXBQAUEnKEZoMfdozHYU_vC-GZE2tlhUiKC0FTM7lEAAAAd1sqrbgdBAnIIPhsxAZcO9grqNlsL6jR8jbHgtsYNn9YAAAAezxUdyBY5j8jOj-MEsGnMYsxZHEMkCx3kIwk2-kV1aQUAAAAf9Xu19MEn2a3m5ub45-LAPgiVWkXv-nmnERiyJP1deQsAAAAgbGjqbr3nVZHGb9w382Vffo8e5AT89i8sQrppUealeIUAAAAh2u6qLRS2kur5whu6K1nXtYXR0HE04TN7_AbHZbBiYQQAAAAiOrKQAJgsyCQv-_m7_ulGC6Jjye2SiVuAznzebgZ7KlsAAAAjYAlh5Z0rrwFbRSzsmt1slSR1rw6ITw2fc0O1Xe0ukiYAAAAkNZby4s1k5WhxKWvFsL1boyeO4kdd8PWrnJhTgQeuSEQAAAAlEZ15q_lPBAxmV5rfBDh4U_bWWDQ3vjmim2jHa2dsjJAAAAAmH-XE2XKcgUJZqaxAJSxNnhpipYojODZnV8pcNcO4bxcAAAAnrE939Hh2_Z0u8q8YwXmgiofs5YgfLH4k85GOHujNP_0AAAAoreaeXZ0xm-s8Nz6szuRiESpUYL5thx5QcFrl4BNF5voAAAAp4cSixk2ZlDZSc3b0Md6Upby7h6fH22OlOi95TYPubfYAAAAqoc7iWKHmCcBqrmBcOJ8yeIoAFdDKKdbUgspEa3ApMIcAAAArgzs4Cx8cud8zOgvial711owrEW54iKwxni1KX299A98AAAAsG4aO8VIWxNChLcOLDvQgnH8AEV_sUE9TYY4086bu1eAAAAAt9YoX71txy2u7pqcqA9FHtiL6lT5c4-QkNwYtp6ZsvQwAAAAuC-IFDYe_6vNuSBHPNSSyow5zH81YBI1A7FG-vHyhtq8AAAAvOJH15AcPa7D8-sJ25qcAcjPW1YuO4zuw0h97CUqbZx4AAAAwF0LU5ngN2DwZaRIB7fRE-W-G_fR-CUyxKZvqC1gnkwEAAAAxXuoKKPYgrec2daEMKKF822Dctu1TGwsluXwgcakBZ88AAAAyeBqgTE-zDIxHOyQ_UHjjDpojpvsu3nyfryBj77zWfe4AAAAzO4KcJbUtZYS-n7y-rv5dN4NfARWLNiXIm7yHvyGhHMoAAAA0iEwgAbHmohCLpFZ4asTvoFuy4GMxki7X_tTiFboX2V0AAAA16FIooB4Klc9ifJXdPs0wM10Iq4Mku6PLmiyd2WPxwyAAAAA2Ju2OQqYVbn6LO4288EPbTPObTW6TyFNSz0XBC9pVoL4AAAA3Wr-MHghLEGYxHD2IKWwx1kNqbHTecAcktwhbx-6s_W4AAAA4ZY_nz9gisqoXHhKj7sq0ngtlxbPDZmGEq1lKP4QAVxoAAAA5qSSAYhugaM7KBXBEWP5IeDQNNtj_rv1DO0LZfvoKmxUAAAA6O9QuWvilmynf-azO6bwdpac4IauTgWtI8tmvrYENRUcAAAA7BR_ny1gvF1QSGvtO4pDfD58pf7_HvHJ5w7gWZKT4okUAAAA8_ncMFQyN96ovx9U3yl3Nnxgv-1B82lqXXJ1bahwy9wsAAAA9Tco7WTk8qjZcTf60XjFZWbbUjtpb-_FYBnS-1ue1tmkAAAA-jHrlEXIy9vsuk60CONSPC0K92TkB11PB4ijeSNfe2toAAAA_qxl4LwJxupj33B8BiN76IgIJdvfTLelZ9cJJbPxlW3kAAABA8QaAfQcLcV_IE7iUMOfsXhboCVTc1q3tzyjIDLadRSAAAABB-bVq1eL4jZCBbg8EmaTl098ppdHeVdlu-zp_ad9UGIYAAABCHsnRwWgAu1TXlcL-qOmcrPrG24uWsCKWelUF6YeMhTYAAABDwswNF3uMOhxBbOkn3OC6y4xGRqWS3CDwntx6FocItXgAAABEeXaiKrQZGcw-Ir2fJLxqjBRDGTPudEs0zgh8QRe8-fQAAABF2Jbe84d2do1fJXlSZCrif5ADuYycF4INV2ZF0QwWmF4AAABGUIajdDY2NIeJknskiStNBWzRokrfkAdyVizFMMS-LlIAAABHIY8SFgZv6kHVIxhdPZIW_5eby1Wiq7bQ-WANZ2iK2MwAAABIMX4Cn5pe-9yfEyCxJcJf1w9GgPjDFYgkCLKTZEGRE-YAAABJZMj_2bs6zY_8orCK0QJI3oD4PBghxcOv7jfQ1RBgAW8AAABKe_Hv_WL_2x1Vy78EEab3JeoTv5R6h7mU02x1dRA3CJUAAABLkRNdTHh6fG9oVlPwCFuuj7_pTURqjH1fCh2YytNp0QkAAABMuKt7XbUa8-ZmheFZnSmjKaUvbv-5Wqql_a11eKk34MQAAABNqA8MpCjqepkldPh2HHd5c3sVFz0aKnA4UNC6ixrBm_gAAABO5k6RpIv7DaEEO0hxqi8nE1S7AF8u7ia1iYcAVUFZw3IAAABPQoTo7s__mCqmgH5TwEtaEscO-9EVeuScP1cwzhYTQZAAAABQnu5x1KcGUX0uGb4-xgau5xGyDqJouVd2RWVZP_sThEgAAABR18WlPdKMLUMjQM9KoCsRwb0xUzTg3jGpX4rSoEYc4CMAAABSqsCuIDDG0STAR-Xiw7gLfQPWEnHEhXJALGbQIqg_9TIAAABT5uZlLHPGyNQeo8dcNPBwwC7MaSyrN6niRsLYzFGdAvsAAABUgWkUh5_QNQtMSTvGyQ0OmNrXwiZTrVkPB3-0nnZXvDwAAABV6UciCqPOWvFN7MeUcKi8wisb8_ksVLOPZbiobP7dtyUAAABWvTJqqRf1kaEuBb--B-6_i54e2I3to6BeDroWrshuBBcAAABXJaY4mRCvLE2bOzBCjtpne9uMQCdB3z-RftyM5oL3q74AAABYEGonO8pt4SMvhXyNWDW0AwAr51RmQ29ZJ95aPMNi3dAAAABZQHSw9M06vq_c6zBhVy9s8TFJ_CVbK41VJ4hp1bHDkO4AAABaHzzeJ3PePtVJbe666NbvSyq0dOBXmefaOQ0xEEFfuLkAAABbLbsFz5CZ3w0Ok24B1P66vztmafy-howF1p7cSQHo9hkAAABcgc2Ov9Svf-Le7MjzWk0dB0wr1haxyqgUGT_OIkkj-0UAAABdxjuu4tRk4ItZ5o4uN77DW2XWIr85VWJ-zqwsavfRacIAAABehLdimT2EIZVFi5jYPn2vAcBCgvi6rtwOZiHtQmnpprMAAABf3GspsEfNuj4KbTauowkHH-D1wRaSj0gJo7d-DJNIF3wiID_KxSWxZcDbN57bymzl1KNrKwetSyDOVpUovb2EjBUcMgAacjJwCkgIARJECiAIhSMGZLO9NjWeqMwlUkSimVQ9-uRZvMl1uo2_duNc4xIg38-TpMlHxIZxrPCHFJ4G5y_FRLMGZkFT-QghWXTVjZUSJAgwEBAaABoAGgAaABoAGgAaABoAGgAaABoAGgAaABoAGgAaAA",
+        "upstream_commit": "3a69df8f01179fce970693f072b710a8ab8dc6c2",
+        "upstream_version": "1.7.0"
+      },
+      "original_bytes": 308,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        12,
+        24,
+        30,
+        41
+      ],
+      "reduction_percent": 14.94,
+      "source_sha256": "395563caf97a5a1c4f30b7ceb0ca5d75cf17a77eb8c07f0293528a9115e18284"
+    },
+    {
+      "file": "9dd950b08ff9c60d44bccc78bea7b771e14db7d98e0616c87a423f1c2a1b5346.json",
+      "minimized_bytes": 33,
+      "minimized_sha256": "9dd950b08ff9c60d44bccc78bea7b771e14db7d98e0616c87a423f1c2a1b5346",
+      "native_response": {
+        "error": "reference SPQR send failed: state decode failed"
+      },
+      "original_bytes": 186,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        11,
+        23,
+        30,
+        41
+      ],
+      "reduction_percent": 82.26,
+      "source_sha256": "41e64c7265a1974c164a44c219413d9c8d9c28b4af67e8754f3141af89c42286"
+    },
+    {
+      "file": "95e278aa1908d87deb55db7e8cdded83cc7e17506f2f40978d58d96ee62de7da.json",
+      "minimized_bytes": 51,
+      "minimized_sha256": "95e278aa1908d87deb55db7e8cdded83cc7e17506f2f40978d58d96ee62de7da",
+      "native_response": {
+        "error": "reference SPQR receive failed: message decode failed"
+      },
+      "original_bytes": 260,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        12,
+        25,
+        30,
+        41
+      ],
+      "reduction_percent": 80.38,
+      "source_sha256": "48d099bdd81cefd74a99167616e6ef8651735c56e093a0199a210a9bde130dd1"
+    },
+    {
+      "file": "d10b36aa74a59bcf4a88185837f658afaf3646eff2bb16c3928d0e9335e945d2.json",
+      "minimized_bytes": 1,
+      "minimized_sha256": "d10b36aa74a59bcf4a88185837f658afaf3646eff2bb16c3928d0e9335e945d2",
+      "native_response": {
+        "error": "request is not valid JSON: expected value at line 1 column 1"
+      },
+      "original_bytes": 320,
+      "probe_ids": [
+        31,
+        41
+      ],
+      "reduction_percent": 99.69,
+      "source_sha256": "61099bcda47b8195c8b36b3dd77e556c27937b6a38b76a1419594cda736b0c82"
+    },
+    {
+      "file": "8f666c68b5bb268ea267540ecd975d3bb06e7e1471c3dcc2ab790a0cc4e669d9.json",
+      "minimized_bytes": 98,
+      "minimized_sha256": "8f666c68b5bb268ea267540ecd975d3bb06e7e1471c3dcc2ab790a0cc4e669d9",
+      "native_response": {
+        "error": "role must be A2B or B2A"
+      },
+      "original_bytes": 101,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        10,
+        16,
+        30,
+        41
+      ],
+      "reduction_percent": 2.97,
+      "source_sha256": "a3adc252bc12b6497aecffe861f34c4ecdfde5ebae2870e9b60f204a35e16274"
+    },
+    {
+      "file": "c370a0797a2dea5018ecf5f55fc59efae8e7a418e74d5d27678ba9814b2c7b3f.json",
+      "minimized_bytes": 35,
+      "minimized_sha256": "c370a0797a2dea5018ecf5f55fc59efae8e7a418e74d5d27678ba9814b2c7b3f",
+      "native_response": {
+        "error": "reference SPQR send returned an empty state"
+      },
+      "original_bytes": 189,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        11,
+        22,
+        30,
+        41
+      ],
+      "reduction_percent": 81.48,
+      "source_sha256": "aba5db602afa7c88dc31cc0c96b57ebd7f9df027b26f37897636501f0b36a477"
+    },
+    {
+      "file": "24e8f754ac20a2e67aa6f44b09e932a4b76f593701db08527179a369b88f9686.json",
+      "minimized_bytes": 16,
+      "minimized_sha256": "24e8f754ac20a2e67aa6f44b09e932a4b76f593701db08527179a369b88f9686",
+      "native_response": {
+        "error": "unsupported operation: "
+      },
+      "original_bytes": 29,
+      "probe_ids": [
+        13,
+        30,
+        41
+      ],
+      "reduction_percent": 44.83,
+      "source_sha256": "b0754fdb9fee80936047c188a7757fb86b0c130b9fb2504e493651277e333bb5"
+    },
+    {
+      "file": "242238e5f0fd800f5b05840a661f1dfd7c4f42ec3ea2909ececd96433ab6b7a8.json",
+      "minimized_bytes": 53,
+      "minimized_sha256": "242238e5f0fd800f5b05840a661f1dfd7c4f42ec3ea2909ececd96433ab6b7a8",
+      "native_response": {
+        "error": "reference SPQR receive failed: state decode failed"
+      },
+      "original_bytes": 301,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        12,
+        27,
+        30,
+        41
+      ],
+      "reduction_percent": 82.39,
+      "source_sha256": "b20d9e43f187536f0e236d7c1a747f1b549845399dedc1622ada6b8728a87348"
+    },
+    {
+      "file": "e7ac0786668e0ff0f02b62bd04f45ff636fd82db63b1104601c975dc005f3a67.json",
+      "minimized_bytes": 1,
+      "minimized_sha256": "e7ac0786668e0ff0f02b62bd04f45ff636fd82db63b1104601c975dc005f3a67",
+      "native_response": {
+        "error": "request is not valid JSON: expected value at line 1 column 1"
+      },
+      "original_bytes": 13,
+      "probe_ids": [
+        31,
+        41
+      ],
+      "reduction_percent": 92.31,
+      "source_sha256": "c528003c0d0002f5b4d982aced622fcb2dc81fefd572bf1ef297f2ec65d29616"
+    },
+    {
+      "file": "3822b81c6d7866fcdd44ff6801f6462379dfb1e9066b7bc7e98dc97438c52ee5.json",
+      "minimized_bytes": 49,
+      "minimized_sha256": "3822b81c6d7866fcdd44ff6801f6462379dfb1e9066b7bc7e98dc97438c52ee5",
+      "native_response": {
+        "error": "message must not be empty"
+      },
+      "original_bytes": 258,
+      "probe_ids": [
+        0,
+        1,
+        3,
+        7,
+        12,
+        30,
+        41
+      ],
+      "reduction_percent": 81.01,
+      "source_sha256": "cb488f585730dcad6529173dd851435351f2fd3beb215b6542df8e259ccbc4f0"
+    },
+    {
+      "file": "d2770a9de42809e8f4bec3d3100b9da369b39f0215e7a54411d36002bdbb6eef.json",
+      "minimized_bytes": 101,
+      "minimized_sha256": "d2770a9de42809e8f4bec3d3100b9da369b39f0215e7a54411d36002bdbb6eef",
+      "native_response": {
+        "profile": "SIGNAL-SPQR-REFERENCE-1",
+        "state": "CiYKIBPPVsnAiZYdkqbU73Rw8o-o6U4gevHG-Y63-7IlsETOGAEiABpMCkoKSAgBEkQKIAiFIwZks702NZ6ozCVSRKKZVD365Fm8yXW6jb9241zjEiDfz5OkyUfEhnGs8IcUngbnL8VEswZmQVP5CCFZdNWNlQ",
+        "upstream_commit": "3a69df8f01179fce970693f072b710a8ab8dc6c2",
+        "upstream_version": "1.7.0"
+      },
+      "original_bytes": 101,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        10,
+        14,
+        20,
+        30,
+        41
+      ],
+      "reduction_percent": 0.0,
+      "source_sha256": "d2770a9de42809e8f4bec3d3100b9da369b39f0215e7a54411d36002bdbb6eef"
+    },
+    {
+      "file": "ed0a6deffe4a1d797b0278f311b8ab092b75e4bcd0a46f83f195e1685fb902fe.json",
+      "minimized_bytes": 20,
+      "minimized_sha256": "ed0a6deffe4a1d797b0278f311b8ab092b75e4bcd0a46f83f195e1685fb902fe",
+      "native_response": {
+        "error": "send requires state"
+      },
+      "original_bytes": 20,
+      "probe_ids": [
+        11,
+        30,
+        41
+      ],
+      "reduction_percent": 0.0,
+      "source_sha256": "ed0a6deffe4a1d797b0278f311b8ab092b75e4bcd0a46f83f195e1685fb902fe"
+    },
+    {
+      "file": "a3b3aaaf162a80f45edaef81f816af97c2171ec8deb2d9df286050a958851442.json",
+      "minimized_bytes": 52,
+      "minimized_sha256": "a3b3aaaf162a80f45edaef81f816af97c2171ec8deb2d9df286050a958851442",
+      "native_response": {
+        "error": "reference SPQR receive failed: message decode failed"
+      },
+      "original_bytes": 261,
+      "probe_ids": [
+        1,
+        3,
+        7,
+        12,
+        25,
+        30,
+        41
+      ],
+      "reduction_percent": 80.08,
+      "source_sha256": "f052279adb58963c36b7f34fb036280d4bd1b2a655b2c0b206ef57efff594473"
+    },
+    {
+      "file": "49ffef1ae525bb0a457b31e6c5f999282195621c41dbf67b11aac0181f9cca45.json",
+      "minimized_bytes": 50,
+      "minimized_sha256": "49ffef1ae525bb0a457b31e6c5f999282195621c41dbf67b11aac0181f9cca45",
+      "native_response": {
+        "error": "message is not valid base64url: Invalid symbol 42, offset 0."
+      },
+      "original_bytes": 261,
+      "probe_ids": [
+        1,
+        3,
+        4,
+        7,
+        12,
+        30,
+        41
+      ],
+      "reduction_percent": 80.84,
+      "source_sha256": "f971a068d829ecf4c80f52bdd56813e94fde338d9fc573fe23739802d69df0f8"
+    }
+  ],
+  "minimized_bytes_total": 1018,
+  "original_bytes_total": 2872,
+  "phase": "1.14",
+  "regression_modes": [
+    "one-shot",
+    "persistent",
+    "pool"
+  ],
+  "source_corpus": "D:\\QORVEX\\fuzz\\corpus\\native-rust\\requests",
+  "version": "0.23.0"
+}

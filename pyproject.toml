@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qorvex"
+version = "0.23.0"
+description = "QORVEX post-quantum cryptographic framework"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["cryptography>=47.0.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+include = ["qorvex*"]
+
+[tool.setuptools.package-data]
+qorvex = ["bin/*.exe"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+

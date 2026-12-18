@@ -1,0 +1,77 @@
+{
+  "comparison": {
+    "interpretation": "Local benchmark only; not a security or cross-platform performance claim.",
+    "median_latency_reduction_percent": 16.62,
+    "median_speedup_ratio": 1.199
+  },
+  "concurrent": {
+    "one_shot": {
+      "aggregate_throughput_ops_s": 410.2,
+      "individual_operations": {
+        "count": 8,
+        "max_ms": 14.239,
+        "median_ms": 12.072,
+        "min_ms": 11.453,
+        "p95_ms": 14.239,
+        "throughput_ops_s": 80.79
+      },
+      "wall_time_ms": 19.502,
+      "workers": 8
+    },
+    "persistent_single_worker": {
+      "aggregate_throughput_ops_s": 139.95,
+      "individual_operations": {
+        "count": 8,
+        "max_ms": 54.332,
+        "median_ms": 31.251,
+        "min_ms": 8.332,
+        "p95_ms": 54.332,
+        "throughput_ops_s": 31.97
+      },
+      "wall_time_ms": 57.163,
+      "workers": 1
+    }
+  },
+  "crash_recovery": {
+    "new_pid": 9200,
+    "old_pid": 24736,
+    "recovered": true,
+    "recovery_operation_ms": 12.953
+  },
+  "created_at": "2026-12-17T22:25:38.629492+00:00",
+  "environment": {
+    "concurrency": 8,
+    "count": 40,
+    "cpu_count": 24,
+    "platform": "Windows-10-10.0.19041-SP0",
+    "processor": "Intel64 Family 6 Model 63 Stepping 2, GenuineIntel",
+    "python": "3.14.10",
+    "warmup": 5
+  },
+  "schema": "QORVEX-SPQR-WORKER-BENCHMARK-1",
+  "sequential": {
+    "one_shot": {
+      "operations": {
+        "count": 40,
+        "max_ms": 8.697,
+        "median_ms": 8.058,
+        "min_ms": 7.118,
+        "p95_ms": 8.57,
+        "throughput_ops_s": 123.85
+      },
+      "worker_pid_reused": false
+    },
+    "persistent": {
+      "operations": {
+        "count": 40,
+        "max_ms": 7.044,
+        "median_ms": 6.719,
+        "min_ms": 6.647,
+        "p95_ms": 6.994,
+        "throughput_ops_s": 148.48
+      },
+      "worker_pid_reused": true
+    }
+  },
+  "version": "0.15.0"
+}

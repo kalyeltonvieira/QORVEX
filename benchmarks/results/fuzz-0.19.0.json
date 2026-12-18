@@ -1,0 +1,16 @@
+{
+  "created_at": "2026-12-17T22:51:44.003843+00:00",
+  "elapsed_seconds": 7.773,
+  "exit_code": 0,
+  "interpretation": "Reproducible local robustness tests, not a cryptographic audit.",
+  "schema": "QORVEX-SPQR-FUZZ-REPORT-1",
+  "scope": [
+    "512 seeded mutated application envelopes",
+    "71 malformed JSON and schema requests followed by a valid native request",
+    "injected SQLite persistence failure",
+    "128 randomized payload round-trips across two sessions with shuffled delivery"
+  ],
+  "stderr": "",
+  "stdout": "....                                                                     [100%]\n4 passed in 6.84s\n",
+  "version": "0.19.0"
+}
